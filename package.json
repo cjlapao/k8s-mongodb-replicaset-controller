@@ -64,6 +64,6 @@
     "ip": "^2.0.1",
     "kubernetes-client": "^9.0.0",
     "luxon": "1.28.1",
-    "mongodb": "3.6.10"
+    "mongodb": "7.9.0"
   }
 }
